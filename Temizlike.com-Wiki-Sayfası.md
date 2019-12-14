@@ -1,0 +1,1 @@
+Temizlike.com sitesinin  kullanımı hakkında bilgiler bulabilirsiniz.
