@@ -1,1 +1,1 @@
-[<meta name="google-site-verification" content="ZkT9FFqlHiTPWKKM2xrdyxDiRLjJbMJ3ck6IIXowYBc" />](<meta name="google-site-verification" content="ZkT9FFqlHiTPWKKM2xrdyxDiRLjJbMJ3ck6IIXowYBc" />)
+<meta name="google-site-verification" content="ZkT9FFqlHiTPWKKM2xrdyxDiRLjJbMJ3ck6IIXowYBc" />
